@@ -1,1 +1,3 @@
 Hello, please type the syntax for printing in the Python language
+The syntax for printing in python is:
+print("any string, that you want to print")
